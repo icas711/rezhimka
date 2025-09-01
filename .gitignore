@@ -1,0 +1,77 @@
+# -----------------------
+# Xcode / iOS / macOS
+# -----------------------
+
+# Build products
+build/
+DerivedData/
+*.app
+*.ipa
+*.dSYM
+*.dSYM.zip
+
+# Workspace data
+*.xcworkspace
+xcuserdata/
+*.xcuserstate
+*.xccheckout
+*.moved-aside
+*.hmap
+
+# Swift Package Manager
+Packages/
+.build/
+.swiftpm/
+
+# CocoaPods
+Pods/
+
+# Carthage
+Carthage/Build/
+
+# fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output/
+
+# Secrets / credentials
+*.p12
+*.key
+*.mobileprovision
+.env
+Secrets/
+Config/*.plist
+
+# -----------------------
+# Flutter
+# -----------------------
+
+# Flutter build outputs
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# iOS / Flutter specific
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Flutter/Generated.xcconfig
+ios/Flutter/App.framework
+ios/Flutter/Flutter.podspec
+ios/Flutter/FlutterPluginRegistrant
+
+# Android / Flutter
+android/.gradle/
+android/app/build/
+android/local.properties
+
+# -----------------------
+# Misc
+# -----------------------
+.DS_Store
+*.swp
+
